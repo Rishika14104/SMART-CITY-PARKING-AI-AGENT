@@ -149,6 +149,11 @@ AI Agent combines all predictions and makes decision.
 
 ##  Output Screenshots
 
+<img width="1920" height="1020" alt="Image" src="https://github.com/user-attachments/assets/cdc50b03-2390-44ca-9ab7-b6cf6ed8ea27" />
+
+<img width="1920" height="1020" alt="Image" src="https://github.com/user-attachments/assets/0afc9c2d-e81f-4259-81fd-1e38eb3f83fc" />
+
+
 ##  Author
 
 **Name:** Kosireddy Rishika  
